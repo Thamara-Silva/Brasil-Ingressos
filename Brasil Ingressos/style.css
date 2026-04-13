@@ -1,0 +1,407 @@
+/*Geral*/
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    
+}
+
+/*Cada parte da estrutura das páginas*/
+
+header {
+    width: 100dvw;
+    height: 100dvh;
+    position: relative;
+}
+
+ .navbar {
+
+    position: fixed;
+    left: 0;
+    right: 0;
+    height: 10%;
+    background-color: #05004c;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    color: white;
+    border-bottom: 1px solid rgba(255, 255, 0, 0.637);
+
+
+
+}
+
+.hero {
+    height: 90dvh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 5%;
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(Imagens/Jogador2.png);
+    background-size: cover;
+    background-position: center 40%;
+    background-repeat: no-repeat;
+}
+
+.hero p{
+    padding: 0.3rem 0 1rem 0;
+}
+
+section {
+    width: 100dvw;
+    height: 100dvh;
+    padding: 2rem;
+
+}
+
+
+footer {
+    width: 100%;
+    padding: 2rem 5%;
+    background-color: #05004c;
+    color: white;
+}
+
+/*Estilização*/
+
+
+.menu {
+    color: white;
+    margin-right: 2dvw;
+}
+
+.link {
+    position: relative;
+    color: white;
+    margin-right: 2rem;
+}
+
+.link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 1px;
+    background: #ffffa4;
+    transition: 0.2s;
+}
+
+.link:hover::after {
+    width: 100%;
+}
+
+.linkativo {
+    color: #ffff3b;
+    margin-right: 2dvw;
+
+}
+
+.linkativo::after {
+    width: 100%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 1dvw;
+}
+
+.logo img {
+    aspect-ratio: 1 / 1;
+    height: 6dvh;
+    width: auto;
+    margin-left: 3dvw;
+
+}
+
+.Br1 {
+    color: rgb(255, 255, 60);
+    font-size: 25px;
+    margin-bottom: 0.1rem;
+}
+
+.texto-logo {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+
+.Br2 {
+    color: white;
+    font-size: 17px;
+}
+
+.hero-content {
+    color: white;
+    max-width: 500px;
+    text-align: left;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-left: 2dvw;
+
+}
+
+.hero-content p {
+    margin: 2rem 0;
+    margin-left: 2dvw;
+    font-size: 1.6rem;
+}
+
+.btn {
+    background: yellow;
+    color: black;
+    padding: 0.8rem 1.5rem;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-left: 2dvw;
+    font-size: 1.2rem;
+    border: 1px solid #9d9d00;
+}
+
+.btn:hover{
+    font-size: 1.3rem;
+    opacity: 0.8;
+}
+
+/*Estilização sessão 1*/
+
+.jogos {
+    width: 100dvw;
+    height: 80dvh;
+    padding: 4rem 5%;
+    background-color: #f5f5f5;
+    
+}
+
+.jogos h2 {
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+    color: #05004c;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-left: 22.5%;
+}
+
+.card {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    width: 300px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    transition: 0.3s;
+}
+
+.data {
+    font-weight: bold;
+    color: black;
+    text-align: center;
+}
+
+.times {
+    font-size: 1.2rem;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+}
+
+.local {
+    color: #555;
+    text-align: center;
+}
+
+.card .btn {
+    align-self: flex-start;
+}
+
+.card a {
+    margin: auto;
+
+}
+
+.card-img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/*Estilização sessão 2*/
+
+.pqnos {
+    background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)),url(Imagens/Torcida.png);
+    background-size: cover;
+    background-position: center 90%;
+    background-repeat: no-repeat;
+    color: white;
+    height: 50dvh;
+}
+
+.pqnos h2 {
+    text-align: center;
+    font-size: 1.6rem;
+    margin-top: 1.5rem;
+}
+
+
+.expli{
+    text-align: center;
+    width: 20%;
+    font-size: 1.1rem;
+}
+
+.container-expli {
+    display: flex;
+    justify-content: space-around;
+    gap: 1.5rem;
+    padding: 2rem;
+    margin-top: 3rem;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 200px;
+}
+
+.item i {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+/*Estilização sessão 3*/
+
+.sobre {
+    background-color: #f5f5f5;
+    color: black;
+    height: 55vh;
+    display: flex;
+}
+
+.box1 h2 {
+    text-align: center;
+    font-size: 1.6rem;
+}
+
+.box2 h2 {
+    font-size: 1.6rem;
+    margin-left: 2.2rem;
+}
+
+.box1 {
+    width: 50%;
+    padding: 2rem;
+
+}
+
+.box2 {
+    background-color: #ffff20;
+    width: 50%;
+    border-radius: 1rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+
+    display: flex; /* 👈 divide em lados */
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem;
+
+}
+
+.conteudo-box2 {
+    width: 60%;
+}
+.img-box2 img {
+    width: 13dvw; /* controla tamanho */
+    height: auto;
+    margin-top: 2.7rem;
+    margin-right: 2.2rem;
+}
+.txtbox1 {
+    font-size: 1.2rem;
+    padding: 2rem 0rem 3rem 1.5rem;
+}
+
+.txtbox2 {
+    font-size: 1.2rem;
+    padding: 2rem 0rem 0rem 3rem;
+    font-weight: bold;
+}
+
+.txtbox {
+    font-size: 1.2rem;
+    padding: 2rem 0rem 0rem 3rem;
+}
+
+.btnsobre{
+    background: #58b000;
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    font-weight: bold;
+    margin-left: 42%;
+    font-size: 1.2rem;
+    width: 10rem;
+    border: 2px solid #428500;
+}
+
+.btnsobre:hover{
+    font-size: 1.3rem;
+    opacity: 0.8;
+}
+/*Estilização footer*/
+
+.footer-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo img {
+    height: 50px;
+}
+
+/* texto da direita */
+.footer-info {
+    text-align: right;
+}
+
+.footer-info h3 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.footer-info p {
+    margin: 0;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
